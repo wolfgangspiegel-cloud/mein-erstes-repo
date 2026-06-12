@@ -1,5 +1,8 @@
 # mein-erstes-repo
 
+![GitHub repo size](https://img.shields.io/github/repo-size/wolfgangspiegel-cloud/mein-erstes-repo)
+![GitHub last commit](https://img.shields.io/github/last-commit/wolfgangspiegel-cloud/mein-erstes-repo)
+
 Willkommen in meinem ersten GitHub Repository!
 
 ## Über dieses Projekt
